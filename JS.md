@@ -18,7 +18,7 @@ loadjs('/js/main.js?v=1.0', function() {
 4. If it does, a second loadjs function loads in the Google map api and the map js file, then triggers a callback function
 5. The callback function calls `initMap()`, defined in [/public/js/map/init.js](https://github.com/madmadmad/parksmart/blob/master/public/js/map/init.js)
 
-### 1. Grunt
+### Grunt
 
 Grunt compiles js files in bundles, so that we can separate out unique functionality like the map, from general functionality like nav and scroll animations. The folder structure looks like this:
 
@@ -53,7 +53,7 @@ uglify: {
 },
 ```
 
-### 2. JS Lib
+### JS Lib
 
 The following third-party plugins are included in a lib directory for convenience. To add them to a bundle, you'll need to move them to a dependencies folder. Try to avoid dumping everything in the main bundle unless it will be loaded on every page.
 
