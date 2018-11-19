@@ -3,6 +3,7 @@ Here you'll find some additional documentation.
 ## Code
 - [Accessibility](https://github.com/madmadmad/craft-starter/wiki/Accessibility)
 - [CSS](https://github.com/madmadmad/craft-starter/wiki/CSS)
+- [HTML](https://github.com/madmadmad/craft-starter/wiki/HTML)
 - [JS](https://github.com/madmadmad/craft-starter/wiki/JS)
 
 ## Process
