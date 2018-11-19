@@ -41,3 +41,14 @@ Paraphrased from the Web Content Accessibility Guidelines (WCAG) 2.0 and section
 * A text equivalent for every non-text element shall be provided (e.g., via "alt", "longdesc", or in element content).
 * When a timed response is required, the user shall be alerted and given sufficient time to indicate more time is required.
 * iFrames suck and the stuff in them will count against you.
+
+## Resources
+* [Free scan](http://wave.webaim.org/)
+* [HTML Markup validator](https://validator.w3.org/)
+* [AXE Chrome plugin](https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?hl=en-US)
+* [Color contrast](http://colorsafe.co/)
+* [Disability simulator](https://www.funkify.org/)
+* [Plugin for XD & Sketch](https://www.getstark.co/)
+* [Dyslexia bookmarklet](https://data.qz.com/2016/dyslexia)
+* [Empathy prompts](https://empathyprompts.net/)
+* [Guide for designers](http://accessibility.voxmedia.com/)
