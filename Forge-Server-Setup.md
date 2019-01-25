@@ -3,10 +3,7 @@
 1. Open [Forge](https://forge.laravel.com)
 2. Create a new Linode server
 3. Give it a name
-4. Select a size
-    - $5/mo for dev servers or CMS-less sites
-    - $10/mo for basic Craft sites
-    - $20/mo+ for heavy sites
+4. Select a size, use the smallest available
 5. Leave database name blank and install MariaDB
 6. Create server (will take 10 minutes or so)
 
