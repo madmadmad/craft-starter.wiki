@@ -42,6 +42,7 @@ A full list of items to complete on a site, including a rough approximation of w
 * Leverage browser caching
 * Emails tested with Litmus
 * Whitelist domain in SendGrid
+* Restrict Google API keys by IP address
 
 
 ## Wrap up
